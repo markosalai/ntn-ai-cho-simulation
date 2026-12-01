@@ -2,9 +2,7 @@
 
 Izvorni kod simulacije iz diplomskog rada:
 
-Simulacija vrednuje uvjetovanu primopredaju u kojoj odluku donosi model strojnog učenja (AI-CHO), uz konvencionalni okidač A3 kao rezervu. Pristup se uspoređuje s primopredajom temeljenom na mjerenjima (A3) i uvjetovanom primopredajom s lokacijskim okidačem (D1-CHO). Model je LEO konstelacija Walker-delta 53°: 880/40/1 na visini od 600 km iznad ruralnog područja u Lici (polumjer 30 km, 20 korisnika). Kanal je modeliran prema 3GPP TR 38.811.
-
-Detaljan opis modela nalazi se u poglavlju 5 rada, rezultati u poglavlju 6, a popis parametara i inačica u Prilogu A.
+Simulacija vrednuje uvjetovanu primopredaju u kojoj odluku donosi model strojnog učenja (AI-CHO), uz konvencionalni okidač A3 kao rezervu. Pristup se uspoređuje s primopredajom temeljenom na mjerenjima (A3) i uvjetovanom primopredajom s lokacijskim okidačem (D1-CHO). Model je LEO konstelacija Walker-delta 53°: 880/40/1 na visini od 600 km iznad ruralnog područja u Lici (polumjer 30 km, 20 korisnika). Kanal je modeliran prema 3GPP TR 38.811 dokumentu.
 
 ## Sadržaj repozitorija
 
